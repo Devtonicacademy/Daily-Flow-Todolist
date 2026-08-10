@@ -1,0 +1,6 @@
+{
+  "name": "Personal Todo List",
+  "description": "A beautiful, clean, and modern personal to-do list application to track school, work, and home tasks with pictures, due dates, and completion status.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
